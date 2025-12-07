@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Sets the character encoding -->
+    <title>Image Clip Animation</title>
+    <!-- Page title -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Links the external CSS file that handles the clip animation -->
+  </head>
+  <body>
+    <!-- Main wrapper for the image slider -->
+    <div class="wrapper">
+      <!-- Radio inputs control which image is visible -->
+      <!-- Only one radio button can be selected at a time -->
+      <input type="radio" name="slide" id="one" checked />
+      <input type="radio" name="slide" id="two" />
+      <input type="radio" name="slide" id="three" />
+      <input type="radio" name="slide" id="four" />
+      <input type="radio" name="slide" id="five" />
+
+      <!-- Image container 1 -->
+      <!-- CSS uses the :checked radio input to apply clip effect -->
+      <div class="img img-1">
+        <img src="images/img-1.jpg" alt="">
+      </div>
+
+      <!-- Image container 2 -->
+      <div class="img img-2">
+        <img src="images/img-2.jpg" alt="" />
+      </div>
+
+      <!-- Image container 3 -->
+      <div class="img img-3">
+        <img src="images/img-3.jpg" alt="" />
+      </div>
+
+      <!-- Image container 4 -->
+      <div class="img img-4">
+        <img src="images/img-4.jpg" alt="" />
+      </div>
+
+      <!-- Image container 5 -->
+      <div class="img img-5">
+        <img src="images/img-5.jpg" alt="" />
+      </div>
+
+      <!-- Slider navigation dots -->
+      <!-- Clicking a label selects the related radio input -->
+      <div class="sliders">
+        <label for="one" class="one"></label>
+        <label for="two" class="two"></label>
+        <label for="three" class="three"></label>
+        <label for="four" class="four"></label>
+        <label for="five" class="five"></label>
+      </div>
+    </div>
+  </body>
+</html>
